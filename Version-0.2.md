@@ -4,7 +4,7 @@ Version 2 comes with RB450 and RB750 series mount holes.
 
 ### Rendered
 
-![BrainPower version 0.2 PCB front rendered](assets/v0.1/BrainPower_v0.2_front_rendered.png)
+![BrainPower version 0.2 PCB front rendered](assets/v0.2/BrainPower_v0.2_front_rendered.png)
 
 ### Actual
 
