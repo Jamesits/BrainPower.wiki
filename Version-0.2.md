@@ -8,6 +8,8 @@ Version 2 comes with RB450 and RB750 series mount holes.
 
 ### Actual
 
+Note: The following photos are from board version 0.2 beta 1 test production; it is not exactly the same as board version 0.2.
+
 #### Board only
 
 Front view
