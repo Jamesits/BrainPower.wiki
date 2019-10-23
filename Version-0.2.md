@@ -1,4 +1,4 @@
-Version 2 comes with RB450 and RB750 series mount holes.
+Version 0.2 comes with RB450 and RB750 series mount holes.
 
 ## Pictures
 
